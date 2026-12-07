@@ -1,0 +1,1793 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ENLIX | SNS MARKETING PARTNER — 経営を支えるSNS運用</title>
+  <meta name="description" content="深い経営理解とSNSマーケティングの専門知見を融合し、事業成長と利益創出を支えるパートナー ENLIX。初回10社限定・月額3万円〜。" />
+  <meta property="og:title" content="ENLIX | 経営を支えるSNS運用" />
+  <meta property="og:description" content="初回10社限定・月額3万円〜｜事業構造への深い理解と、データ・行動心理学に基づく成約導線、4大映像表現（実写・アニメ・線画・混合）で経営の資産を構築します。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://enlix-sns.github.io/lp/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "ENLIX（エンリックス）",
+    "description": "経営理解とSNSマーケティングの専門知見に基づくSNS運用代行・AI映像制作・公式LINE構築",
+    "address": {
+      "@type": "PostalAddress",
+      "postalCode": "252-0314",
+      "addressRegion": "神奈川県",
+      "addressLocality": "相模原市南区",
+      "streetAddress": "南台6丁目14-25 トーシンコーポ南台"
+    },
+    "telephone": "+81-90-1524-8970"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-primary: #0D1522;
+      --bg-secondary: #111B2B;
+      --bg-card: #152134;
+      --accent-gold: #D4C49E;
+      --accent-gold-light: #E6D8B8;
+      --accent-gold-dark: #B5A37A;
+      --text-primary: #F8FAFC;
+      --text-secondary: #CBD5E1;
+      --text-muted: #94A3B8;
+      --border-subtle: rgba(212, 196, 158, 0.16);
+      --border-strong: rgba(212, 196, 158, 0.45);
+      --line-green: #06C755;
+      --line-green-hover: #05B34C;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Inter', 'Noto Sans JP', sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.85;
+      letter-spacing: 0.03em;
+    }
+
+    body {
+      overflow-x: hidden;
+      padding-bottom: 72px;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(13, 21, 34, 0.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: 'Cormorant Garamond', 'Inter', serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      color: var(--text-primary);
+      line-height: 1;
+    }
+
+    .brand-sub {
+      font-size: 0.62rem;
+      letter-spacing: 0.22em;
+      color: var(--accent-gold);
+      margin-top: 4px;
+    }
+
+    nav.desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    nav.desktop-nav a {
+      transition: color 0.2s ease;
+    }
+
+    nav.desktop-nav a:hover {
+      color: var(--accent-gold);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .header-tel {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    .header-tel strong {
+      font-size: 0.92rem;
+      color: var(--text-primary);
+      letter-spacing: 0.06em;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      letter-spacing: 0.05em;
+      transition: all 0.25s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--accent-gold), var(--accent-gold-dark));
+      color: #0D1522;
+    }
+
+    .btn-gold:hover {
+      background: linear-gradient(135deg, var(--accent-gold-light), var(--accent-gold));
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--border-strong);
+      color: var(--accent-gold);
+    }
+
+    .btn-outline:hover {
+      background: rgba(212, 196, 158, 0.08);
+    }
+
+    .btn-line {
+      background: var(--line-green);
+      color: #FFFFFF;
+    }
+
+    .btn-line:hover {
+      background: var(--line-green-hover);
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      padding: 112px 0 96px;
+      background:
+        radial-gradient(circle at 82% 18%, rgba(212, 196, 158, 0.09), transparent 48%),
+        linear-gradient(180deg, #0D1522 0%, #101A2B 100%);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hero-bg-diamond {
+      position: absolute;
+      top: 50%;
+      right: -80px;
+      transform: translateY(-50%);
+      width: 520px;
+      height: 520px;
+      opacity: 0.07;
+      pointer-events: none;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 16px;
+      border: 1px solid var(--border-strong);
+      border-radius: 2px;
+      font-size: 0.78rem;
+      color: var(--accent-gold);
+      background: rgba(212, 196, 158, 0.05);
+      margin-bottom: 28px;
+      letter-spacing: 0.08em;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.4vw, 3.25rem);
+      font-weight: 700;
+      line-height: 1.36;
+      letter-spacing: 0.04em;
+      margin-bottom: 28px;
+      max-width: 880px;
+    }
+
+    .hero h1 span {
+      color: var(--accent-gold);
+    }
+
+    .hero-lead {
+      max-width: 740px;
+      font-size: 1.02rem;
+      color: var(--text-secondary);
+      margin-bottom: 48px;
+      line-height: 1.95;
+      word-break: normal;
+    }
+
+    .hero-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+
+    .pillar-card {
+      position: relative;
+      background: rgba(21, 33, 52, 0.85);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 28px 24px;
+    }
+
+    .pillar-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 24px;
+      width: 32px;
+      height: 2px;
+      background: var(--accent-gold);
+    }
+
+    .pillar-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+      letter-spacing: 0.2em;
+      margin-bottom: 10px;
+    }
+
+    .pillar-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+
+    .pillar-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.8;
+      word-break: normal;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .hero-cta-group .btn {
+      padding: 16px 32px;
+      font-size: 0.98rem;
+    }
+
+    .hero-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Section General */
+    section {
+      padding: 96px 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 740px;
+      margin: 0 auto 60px;
+    }
+
+    .section-diamond {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border: 1px solid var(--accent-gold);
+      transform: rotate(45deg);
+      margin-bottom: 14px;
+    }
+
+    .section-en {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      color: var(--accent-gold);
+      margin-bottom: 12px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.65rem, 3vw, 2.2rem);
+      font-weight: 700;
+      line-height: 1.45;
+      margin-bottom: 18px;
+    }
+
+    .section-header p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      line-height: 1.9;
+      word-break: normal;
+    }
+
+    /* Philosophy / Core Approach */
+    .approach-manifesto {
+      background: linear-gradient(135deg, rgba(21, 33, 52, 0.92) 0%, rgba(13, 21, 34, 0.98) 100%);
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      padding: 44px 48px;
+      margin-bottom: 32px;
+    }
+
+    .manifesto-lead {
+      font-size: clamp(1.15rem, 2.1vw, 1.4rem);
+      font-weight: 700;
+      color: var(--accent-gold);
+      line-height: 1.7;
+      margin-bottom: 20px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border-subtle);
+      word-break: normal;
+    }
+
+    .manifesto-text {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.95;
+      word-break: normal;
+    }
+
+    .manifesto-text p {
+      margin-bottom: 16px;
+    }
+
+    .manifesto-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    .dual-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .dual-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 34px 30px;
+    }
+
+    .dual-tag {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      color: var(--accent-gold);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .dual-card h3 {
+      font-size: 1.18rem;
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+
+    .dual-card p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.85;
+      word-break: normal;
+    }
+
+    /* Creative Matrix */
+    .creative-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .creative-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 26px 22px;
+      transition: border-color 0.25s ease;
+    }
+
+    .creative-card:hover {
+      border-color: var(--border-strong);
+    }
+
+    .creative-tag {
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      color: var(--accent-gold);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .creative-card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 10px;
+    }
+
+    .creative-card p {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      line-height: 1.8;
+      word-break: normal;
+    }
+
+    /* Comparison Table */
+    .comparison-wrap {
+      overflow-x: auto;
+    }
+
+    table.comp-table {
+      width: 100%;
+      min-width: 720px;
+      border-collapse: collapse;
+      background: var(--bg-card);
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .comp-table th, .comp-table td {
+      padding: 20px 24px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-subtle);
+      font-size: 0.92rem;
+      line-height: 1.75;
+      word-break: normal;
+    }
+
+    .comp-table th {
+      background: #0F1827;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .comp-table th.enlix-col {
+      background: rgba(212, 196, 158, 0.14);
+      color: var(--accent-gold);
+      border-left: 1px solid var(--border-strong);
+      border-right: 1px solid var(--border-strong);
+    }
+
+    .comp-table td.enlix-col {
+      background: rgba(212, 196, 158, 0.05);
+      border-left: 1px solid var(--border-strong);
+      border-right: 1px solid var(--border-strong);
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    /* Special Campaign Banner */
+    .campaign-banner {
+      background: linear-gradient(135deg, rgba(212, 196, 158, 0.12) 0%, rgba(21, 33, 52, 0.95) 100%);
+      border: 1px solid var(--accent-gold);
+      border-radius: 8px;
+      padding: 36px 40px;
+      margin-bottom: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .campaign-info {
+      flex: 1 1 520px;
+    }
+
+    .campaign-tag {
+      display: inline-block;
+      background: var(--accent-gold);
+      color: #0D1522;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 2px;
+      letter-spacing: 0.1em;
+      margin-bottom: 12px;
+    }
+
+    .campaign-info h3 {
+      font-size: clamp(1.35rem, 2.4vw, 1.7rem);
+      font-weight: 700;
+      margin-bottom: 12px;
+      line-height: 1.45;
+    }
+
+    .campaign-info h3 span {
+      color: var(--accent-gold);
+    }
+
+    .campaign-info p {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      line-height: 1.85;
+      word-break: normal;
+    }
+
+    .campaign-price-cta {
+      flex: 0 0 auto;
+      text-align: center;
+      background: rgba(13, 21, 34, 0.85);
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      padding: 24px 30px;
+      min-width: 270px;
+    }
+
+    .campaign-price-label {
+      font-size: 0.78rem;
+      color: var(--accent-gold);
+      font-weight: 600;
+      margin-bottom: 6px;
+      letter-spacing: 0.06em;
+    }
+
+    .campaign-price-val {
+      font-size: 2.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .campaign-price-val small {
+      font-size: 0.84rem;
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    /* Pricing Section */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .plan-card {
+      position: relative;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 36px 28px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .plan-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+    }
+
+    .plan-card.popular {
+      border: 1px solid var(--accent-gold);
+      background: linear-gradient(180deg, #19273D 0%, #152134 100%);
+    }
+
+    .popular-badge {
+      position: absolute;
+      top: -13px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--accent-gold);
+      color: #0D1522;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 3px 16px;
+      border-radius: 2px;
+      letter-spacing: 0.1em;
+      white-space: nowrap;
+    }
+
+    .plan-en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      color: var(--accent-gold);
+    }
+
+    .plan-name {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin: 4px 0 20px;
+    }
+
+    .plan-price-box {
+      padding: 20px 0;
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 24px;
+    }
+
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 10px;
+    }
+
+    .price-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .price-label {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .price-val {
+      font-size: 1.42rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .price-val small {
+      font-size: 0.78rem;
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    .plan-features {
+      list-style: none;
+      margin-bottom: 30px;
+      flex-grow: 1;
+    }
+
+    .plan-features li {
+      position: relative;
+      padding-left: 20px;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+      line-height: 1.7;
+      word-break: normal;
+    }
+
+    .plan-features li::before {
+      content: "◆";
+      position: absolute;
+      left: 0;
+      top: 1px;
+      font-size: 0.65rem;
+      color: var(--accent-gold);
+    }
+
+    .pricing-notes {
+      margin-top: 32px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 22px 26px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.85;
+      word-break: normal;
+    }
+
+    .pricing-notes p {
+      margin-bottom: 8px;
+    }
+
+    .pricing-notes p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Assurance Grid */
+    .assurance-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .assurance-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 32px 28px;
+    }
+
+    .assurance-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      color: var(--accent-gold);
+      margin-bottom: 12px;
+    }
+
+    .assurance-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+
+    .assurance-card p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.85;
+      word-break: normal;
+    }
+
+    /* Steps */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .step-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 28px 24px;
+    }
+
+    .step-badge {
+      display: inline-block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      color: #0D1522;
+      background: var(--accent-gold);
+      padding: 2px 12px;
+      border-radius: 2px;
+      margin-bottom: 16px;
+    }
+
+    .step-card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+
+    .step-card p {
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+      line-height: 1.8;
+      word-break: normal;
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 840px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    details.faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 22px 26px;
+    }
+
+    details.faq-item[open] {
+      border-color: var(--border-strong);
+    }
+
+    summary.faq-q {
+      font-weight: 700;
+      font-size: 0.98rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      line-height: 1.6;
+      word-break: normal;
+    }
+
+    summary.faq-q::-webkit-details-marker {
+      display: none;
+    }
+
+    summary.faq-q::after {
+      content: "+";
+      font-size: 1.3rem;
+      color: var(--accent-gold);
+      font-weight: 400;
+      flex-shrink: 0;
+    }
+
+    details.faq-item[open] summary.faq-q::after {
+      content: "−";
+    }
+
+    .faq-a {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      line-height: 1.85;
+      word-break: normal;
+    }
+
+    /* CTA & Form */
+    .cta-box {
+      background: linear-gradient(135deg, #152134 0%, #0E1726 100%);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 56px 40px;
+      text-align: center;
+      margin-bottom: 44px;
+    }
+
+    .cta-box h2 {
+      font-size: clamp(1.55rem, 3vw, 2.15rem);
+      margin-bottom: 18px;
+      line-height: 1.45;
+    }
+
+    .cta-box > p {
+      max-width: 680px;
+      margin: 0 auto 36px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      line-height: 1.9;
+      word-break: normal;
+    }
+
+    .line-action-card {
+      max-width: 680px;
+      margin: 0 auto 20px;
+      background: rgba(13, 21, 34, 0.85);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .qr-box {
+      background: #FFFFFF;
+      padding: 12px;
+      border-radius: 6px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .qr-box span {
+      display: block;
+      color: #0D1522;
+      font-size: 0.72rem;
+      font-weight: 700;
+      margin-top: 6px;
+      letter-spacing: 0.04em;
+    }
+
+    .line-btn-wrap {
+      flex: 1 1 320px;
+      text-align: left;
+    }
+
+    .line-btn-wrap p {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin-top: 12px;
+      line-height: 1.75;
+      word-break: normal;
+    }
+
+    .form-wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 40px 36px;
+    }
+
+    .form-wrap h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .form-sub-note {
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+      line-height: 1.7;
+      word-break: normal;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text-secondary);
+    }
+
+    .badge-req {
+      background: #B91C1C;
+      color: #FFF;
+      font-size: 0.68rem;
+      padding: 2px 6px;
+      border-radius: 2px;
+      margin-left: 6px;
+    }
+
+    .badge-opt {
+      background: #475569;
+      color: #FFF;
+      font-size: 0.68rem;
+      padding: 2px 6px;
+      border-radius: 2px;
+      margin-left: 6px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: 4px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: #0D1522;
+      color: var(--text-primary);
+      font-size: 0.94rem;
+      font-family: inherit;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent-gold);
+    }
+
+    textarea.form-control {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    #form-success {
+      display: none;
+      text-align: center;
+      padding: 32px 16px;
+    }
+
+    /* Footer */
+    footer {
+      background: #090F19;
+      padding: 64px 0 40px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 44px;
+    }
+
+    .footer-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      color: var(--accent-gold);
+      margin-bottom: 16px;
+    }
+
+    .footer-list {
+      list-style: none;
+    }
+
+    .footer-list li {
+      margin-bottom: 10px;
+      line-height: 1.7;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.8rem;
+    }
+
+    /* Sticky Bottom Bar */
+    .sticky-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(13, 21, 34, 0.96);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border-strong);
+      padding: 10px 16px;
+      z-index: 99;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .sticky-bar .btn {
+      padding: 10px 22px;
+      font-size: 0.86rem;
+    }
+
+    @media (max-width: 960px) {
+      nav.desktop-nav, .header-tel {
+        display: none;
+      }
+      .hero-pillars, .dual-grid, .pricing-grid, .assurance-grid, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .creative-grid, .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .campaign-price-cta {
+        width: 100%;
+      }
+      .approach-manifesto {
+        padding: 32px 24px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .creative-grid, .steps-grid {
+        grid-template-columns: 1fr;
+      }
+      .cta-box, .form-wrap, .campaign-banner, .line-action-card {
+        padding: 28px 20px;
+      }
+      .line-btn-wrap {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <polygon points="20,2 38,20 20,38 2,20" stroke="#D4C49E" stroke-width="1.5" />
+          <polygon points="20,9 31,20 20,31 9,20" stroke="#D4C49E" stroke-width="1" stroke-opacity="0.6" />
+          <line x1="2" y1="20" x2="38" y2="20" stroke="#D4C49E" stroke-width="0.8" stroke-opacity="0.4" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">ENLIX</span>
+          <span class="brand-sub">SNS MARKETING PARTNER</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav">
+        <a href="#philosophy">私たちの思想</a>
+        <a href="#creative">映像表現</a>
+        <a href="#comparison">他社との違い</a>
+        <a href="#pricing">料金・プラン</a>
+        <a href="#assurance">3つの安心保証</a>
+        <a href="#faq">よくある質問</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-tel">
+          <span>関東拠点・全国対応（9:00〜21:00）</span>
+          <strong>TEL. 090-1524-8970</strong>
+        </div>
+        <a href="https://lin.ee/xar3wN6" target="_blank" rel="noopener" class="btn btn-line">公式LINEで無料相談</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="hero">
+    <svg class="hero-bg-diamond" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <polygon points="200,10 390,200 200,390 10,200" stroke="#D4C49E" stroke-width="1.5" />
+      <polygon points="200,60 340,200 200,340 60,200" stroke="#D4C49E" stroke-width="1" />
+      <polygon points="200,110 290,200 200,290 110,200" stroke="#D4C49E" stroke-width="1" />
+    </svg>
+
+    <div class="container">
+      <div class="hero-eyebrow">初回10社限定・月額3万円〜｜経営理解 × SNS専門家の実践パートナー</div>
+      <h1>経営を支えるSNS運用。<br /><span>深い事業理解と専門知見</span>で、<br />企業の成長基盤を創る。</h1>
+      <p class="hero-lead">
+        SNSは単なる再生数競争ではなく、企業の利益と成長を押し上げる経営戦略そのものです。ENLIXは、貴社のビジネスモデルや粗利構造まで深く理解した<strong>「経営の伴走者」</strong>であり、同時にデータ・行動心理学・最新映像表現を駆使する<strong>「SNSマーケティングの専門家」</strong>として、経営の資産となる集客・成約基盤を構築します。
+      </p>
+
+      <div class="hero-pillars">
+        <div class="pillar-card">
+          <div class="pillar-num">01 / BUSINESS</div>
+          <div class="pillar-title">経営理解に基づく事業逆算設計</div>
+          <div class="pillar-desc">貴社の商材単価・利益構造・獲得コストを踏まえ、経営インパクトに直結するSNS戦略を描きます。</div>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-num">02 / ARCHITECTURE</div>
+          <div class="pillar-title">SNS専門家としての導線・データ設計</div>
+          <div class="pillar-desc">感覚的な運用を排し、行動心理学とデータ検証に基づく公式LINE成約導線で売上・予約へ繋げます。</div>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-num">03 / EXPRESSION</div>
+          <div class="pillar-title">トレンド適応型の4大映像表現</div>
+          <div class="pillar-desc">実写・アニメ・線画・混合の4表現を最適実装し、企業の品格を守りながら高い視聴維持率を実現します。</div>
+        </div>
+      </div>
+
+      <div class="hero-cta-group">
+        <a href="https://lin.ee/xar3wN6" target="_blank" rel="noopener" class="btn btn-line">公式LINEで無料相談・空き枠を確認する</a>
+        <a href="#pricing" class="btn btn-outline">初回10社限定枠・料金プランを見る</a>
+      </div>
+      <p class="hero-note">※無料相談は公式LINEにて24時間受付中（強引な営業電話・売り込みは一切いたしません）</p>
+    </div>
+  </section>
+
+  <!-- Philosophy / Core Approach -->
+  <section id="philosophy">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-diamond"></span>
+        <span class="section-en">PHILOSOPHY</span>
+        <h2>「経営理解」と「SNSの専門性」を融合し、事業を支える</h2>
+        <p>私たちが提供するのは単なる動画制作の代行ではありません。経営の数字と未来に寄り添うパートナーシップです。</p>
+      </div>
+
+      <div class="approach-manifesto">
+        <div class="manifesto-lead">
+          再生数が伸びても、経営が前に進まなければ意味がない。<br />
+          経営者の視点で事業を捉え、SNS専門家の技術で成約へ導く。
+        </div>
+        <div class="manifesto-text">
+          <p>
+            どれだけ派手な企画で再生回数を集めても、ターゲット外の視聴者ばかりでは商談や来店には繋がりません。逆に、どれほど優れた商品やサービスを持つ企業であっても、現代のSNSアルゴリズムと視聴者心理に沿った届け方ができなければ、その価値は市場に届きません。
+          </p>
+          <p>
+            ENLIXは、まず経営者様と同じ目線で<strong>「どの事業を伸ばすべきか」「誰に届けば利益が残るのか」という経営の全体像を深く理解</strong>します。その上で、SNSマーケティングの専門家として<strong>「どの切り口なら指が止まるか」「どうすれば公式LINEへ自然に移動し、成約に至るか」をデータと行動心理学で設計</strong>し、日々の運用まで一気通貫で担います。
+          </p>
+        </div>
+      </div>
+
+      <div class="dual-grid">
+        <div class="dual-card">
+          <span class="dual-tag">01 / BUSINESS PERSPECTIVE</span>
+          <h3>経営理解：事業のフェーズと利益構造に寄り添う</h3>
+          <p>
+            画一的なテンプレートを当てはめるのではなく、貴社のビジネスモデル・強み・競合環境・現場のリソースまで把握します。初期2ヶ月はInstagram Reels・TikTok・公式LINEに集中投資して最短で勝ち筋を作り、3ヶ月目以降に事業拡大に合わせて全6SNSへ広げるなど、経営判断に即した投資対効果を追求します。
+          </p>
+        </div>
+
+        <div class="dual-card">
+          <span class="dual-tag">02 / SNS SPECIALIST</span>
+          <h3>SNS専門家：感覚を排したアルゴリズム攻略と導線構築</h3>
+          <p>
+            SNSの専門家として、視聴維持率・保存数・遷移率などのインサイトデータを分析し、改善を回し続けます。最新の映像トレンド（実写・アニメ・線画・混合表現）と、予約・顧客育成の基盤となる公式LINEの成約導線を掛け合わせ、一過性のバズではない「経営の資産」となるアカウントを育て上げます。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Creative Matrix -->
+  <section id="creative" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-diamond"></span>
+        <span class="section-en">CREATIVE DIRECTION</span>
+        <h2>トレンドと商材に最適化された4つの映像表現</h2>
+        <p>SNS専門家として、単一パターンの編集に頼らず、商材の特性とターゲットの心理反応に合わせて4つの表現手法を使い分け、視聴維持率とブランド価値を同時に高めます。</p>
+      </div>
+
+      <div class="creative-grid">
+        <div class="creative-card">
+          <span class="creative-tag">PATTERN 01 / LIVE ACTION</span>
+          <h3>実写表現</h3>
+          <p>現場のリアルな空気感や代表者・スタッフの信頼性をダイレクトに伝え、BtoB商材や店舗の安心感を醸成します。</p>
+        </div>
+
+        <div class="creative-card">
+          <span class="creative-tag">PATTERN 02 / AI ANIMATION</span>
+          <h3>アニメ表現</h3>
+          <p>無形商材や複雑なビジネスモデルも視覚的に分かりやすく翻訳し、冒頭2秒の離脱を防ぎます。</p>
+        </div>
+
+        <div class="creative-card">
+          <span class="creative-tag">PATTERN 03 / LINE ART</span>
+          <h3>線画表現</h3>
+          <p>洗練されたミニマルな線画アニメーションにより、企業の品格を損なわず知的で記憶に残る世界観を演出します。</p>
+        </div>
+
+        <div class="creative-card">
+          <span class="creative-tag">PATTERN 04 / HYBRID MIX</span>
+          <h3>実写×AI混合表現</h3>
+          <p>リアルな実写映像にAIアニメーションやエフェクトを融合させ、タイムライン上で圧倒的な差別化を実現します。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison -->
+  <section id="comparison">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-diamond"></span>
+        <span class="section-en">WHY ENLIX</span>
+        <h2>一般的なSNS運用代行とENLIXの決定的な違い</h2>
+        <p>「ただ動画を投稿するだけの外注」と「経営を支えるSNSパートナー」の違いを明確にしています。</p>
+      </div>
+
+      <div class="comparison-wrap">
+        <table class="comp-table">
+          <thead>
+            <tr>
+              <th style="width: 22%;">比較項目</th>
+              <th style="width: 38%;">一般的なSNS運用代行・編集会社</th>
+              <th class="enlix-col" style="width: 40%;">ENLIX（エンリックス）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>スタンス・視点</strong></td>
+              <td>「再生数・フォロワー数を増やすこと」自体が目的化</td>
+              <td class="enlix-col">経営理解に基づき「売上・商談・採用など経営課題の解決」から逆算</td>
+            </tr>
+            <tr>
+              <td><strong>戦略と導線設計</strong></td>
+              <td>感覚的な企画や流行の模倣のみで、その後の受け皿がない</td>
+              <td class="enlix-col">データ×行動心理学に基づく「公式LINE成約導線」まで一貫構築</td>
+            </tr>
+            <tr>
+              <td><strong>映像表現の引き出し</strong></td>
+              <td>テンプレート通りの単調なカット編集・テロップ入れのみ</td>
+              <td class="enlix-col">実写・アニメ・線画・混合の4パターンをトレンドに合わせて最適実装</td>
+            </tr>
+            <tr>
+              <td><strong>媒体展開のステップ</strong></td>
+              <td>最初から複数媒体に手を広げ、リソースが分散して中途半端に</td>
+              <td class="enlix-col">初期2ヶ月はIG Reels・TikTok・LINEに集中。3ヶ月目〜最大6SNSへ拡張可</td>
+            </tr>
+            <tr>
+              <td><strong>導入ハードル・料金</strong></td>
+              <td>最初から月額30万〜50万円以上の高額契約のみで試しづらい</td>
+              <td class="enlix-col">初回10社限定で月額3万円〜開始可能。事業規模に応じた3段階プランも完備</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing & Plans -->
+  <section id="pricing" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-diamond"></span>
+        <span class="section-en">PLANS &amp; PRICING</span>
+        <h2>初回10社限定の特別導入枠 ＆ 本格運用3プラン</h2>
+        <p>
+          まずはスモールスタートで効果を実感したい経営者様向けの「初回10社限定・月額3万円〜」の特別枠と、本格的に成約導線を構築する3段階の標準プランをご用意しています。
+        </p>
+      </div>
+
+      <!-- First 10 Companies Campaign Banner -->
+      <div class="campaign-banner">
+        <div class="campaign-info">
+          <span class="campaign-tag">初回10社限定｜先行モニター導入枠</span>
+          <h3>まずはスモールスタートで始めたい企業様へ<br /><span>月額 30,000円（税別）〜</span> 導入可能</h3>
+          <p>
+            実績公開のご協力（事例掲載）を条件に、初期コストを抑えてENLIXのSNS運用・映像制作をご体験いただける初回10社限定の特別枠です。枠が埋まり次第終了となりますので、空き状況は公式LINEよりお問い合わせください。
+          </p>
+        </div>
+        <div class="campaign-price-cta">
+          <div class="campaign-price-label">初回10社限定 特別スタート価格</div>
+          <div class="campaign-price-val">30,000<small>円〜 / 月（税別）</small></div>
+          <a href="https://lin.ee/xar3wN6" target="_blank" rel="noopener" class="btn btn-line" style="width: 100%;">公式LINEで空き枠を確認する</a>
+        </div>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Entry -->
+        <div class="plan-card">
+          <span class="plan-en">ENTRY PLAN</span>
+          <h3 class="plan-name">エントリー</h3>
+          <div class="plan-price-box">
+            <div class="price-row">
+              <span class="price-label">初期費用</span>
+              <span class="price-val">200,000<small>円（税別）</small></span>
+            </div>
+            <div class="price-row">
+              <span class="price-label">月額委託料</span>
+              <span class="price-val">200,000<small>円/月（税別）</small></span>
+            </div>
+          </div>
+          <ul class="plan-features">
+            <li>初期2ヶ月：Instagram Reels / TikTok 運用代行</li>
+            <li>公式LINE 初期構築（基本メニュー・あいさつ設定）＆運用</li>
+            <li>事業理解・商圏分析および行動心理学に基づく成約導線設計</li>
+            <li>企画構成・台本作成・映像編集・投稿代行</li>
+            <li>月次インサイト数値レポート・改善提案</li>
+            <li>3ヶ月目以降：オプションにて全6SNS・高度映像拡張可</li>
+          </ul>
+          <a href="https://lin.ee/xar3wN6" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%;">公式LINEでこのプランを相談する</a>
+        </div>
+
+        <!-- Standard -->
+        <div class="plan-card popular">
+          <div class="popular-badge">一番人気・推奨プラン</div>
+          <span class="plan-en">STANDARD PLAN</span>
+          <h3 class="plan-name">スタンダード</h3>
+          <div class="plan-price-box">
+            <div class="price-row">
+              <span class="price-label">初期費用</span>
+              <span class="price-val">300,000<small>円（税別）</small></span>
+            </div>
+            <div class="price-row">
+              <span class="price-label">月額委託料</span>
+              <span class="price-val">300,000<small>円/月（税別）</small></span>
+            </div>
+          </div>
+          <ul class="plan-features">
+            <li><strong>エントリープランの全提供内容を網羅</strong></li>
+            <li>投稿本数・検証スピードの強化による早期アルゴリズム定着</li>
+            <li>実写・アニメ・線画・混合を組み合わせた高維持率編集</li>
+            <li>公式LINE 予約・顧客育成導線の設計およびABテスト</li>
+            <li>隔週〜月次の定例戦略ミーティングによる高速PDCA</li>
+            <li>3ヶ月目以降：オプションにて全6SNS・高度映像拡張可</li>
+          </ul>
+          <a href="https://lin.ee/xar3wN6" target="_blank" rel="noopener" class="btn btn-gold" style="width: 100%;">公式LINEで無料相談・見積りを依頼する</a>
+        </div>
+
+        <!-- Premium -->
+        <div class="plan-card">
+          <span class="plan-en">PREMIUM PLAN</span>
+          <h3 class="plan-name">プレミアム</h3>
+          <div class="plan-price-box">
+            <div class="price-row">
+              <span class="price-label">初期費用</span>
+              <span class="price-val">500,000<small>円（税別）</small></span>
+            </div>
+            <div class="price-row">
+              <span class="price-label">月額委託料</span>
+              <span class="price-val">500,000<small>円/月（税別）</small></span>
+            </div>
+          </div>
+          <ul class="plan-features">
+            <li><strong>スタンダードプランの全提供内容を網羅</strong></li>
+            <li>AIアニメーション・実写混合・線画表現のフル活用制作</li>
+            <li>複数事業・複数アカウント展開を見据えた包括的SNS戦略</li>
+            <li>公式LINE 顧客セグメント設計・成約率最大化チューニング</li>
+            <li>専任ディレクターによる最優先制作ライン確保</li>
+            <li>3ヶ月目以降：全6SNS展開（YT Shorts/X/Threads/FB）優先対応</li>
+          </ul>
+          <a href="https://lin.ee/xar3wN6" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%;">公式LINEでこのプランを相談する</a>
+        </div>
+      </div>
+
+      <div class="pricing-notes">
+        <p>※継続的な発信によるアルゴリズムへの定着と成約導線の構築を目的とするため、<strong>最低契約期間は3ヶ月間</strong>（4ヶ月目以降は1ヶ月ごとの自動更新）となります。</p>
+        <p>※日々の撮影素材は、当方が作成する企画台本・撮影指示書に沿って貴社にて撮影・ご提出いただく形式（スマホ撮影で完結）を採用しております。</p>
+        <p>※制作物の修正は初稿提出後1回まで（テロップ文言の微調整等）標準対応いたします。複数アカウント同時契約やカスタマイズのご相談も承ります。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 Assurances -->
+  <section id="assurance">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-diamond"></span>
+        <span class="section-en">TRUST &amp; GOVERNANCE</span>
+        <h2>経営のパートナーとしてお約束する3つの安心保証</h2>
+        <p>外注における不透明さやリスクを徹底排除し、安心して事業成長をお任せいただける体制を整えています。</p>
+      </div>
+
+      <div class="assurance-grid">
+        <div class="assurance-card">
+          <div class="assurance-num">ASSURANCE 01</div>
+          <h3>すべての数値データを開示</h3>
+          <p>投稿ごとの視聴維持率・保存数・プロフィール遷移率・公式LINE友だち追加数まで、すべての運用データを毎月レポートで完全公開。ブラックボックスのない透明なパートナーシップを徹底します。</p>
+        </div>
+
+        <div class="assurance-card">
+          <div class="assurance-num">ASSURANCE 02</div>
+          <h3>公開前の事前確認と品格遵守</h3>
+          <p>すべての企画台本および編集済みクリエイティブは、公開前に必ず貴社へ事前共有いたします。企業の信頼やブランドイメージを損なう表現は一切行いません。</p>
+        </div>
+
+        <div class="assurance-card">
+          <div class="assurance-num">ASSURANCE 03</div>
+          <h3>代表・専任チームによる直接伴走</h3>
+          <p>下請けへの丸投げは一切行いません。品質担保のため専任チーム制を採用し、代表・小倉をはじめとするコアメンバーが経営理解から戦略改善まで責任を持って伴走します。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Onboarding Flow -->
+  <section id="flow" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-diamond"></span>
+        <span class="section-en">ONBOARDING FLOW</span>
+        <h2>導入の流れ</h2>
+        <p>公式LINEでの無料相談から最短2週間〜翌月でのスピーディな運用開始が可能です。</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-badge">STEP 01</span>
+          <h3>公式LINEより無料相談</h3>
+          <p>まずは公式LINEへご登録いただき、メッセージにて貴社の事業内容や現在のお悩み、ご希望プランをお知らせください。</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-badge">STEP 02</span>
+          <h3>事業ヒアリング・戦略ご提案</h3>
+          <p>オンラインヒアリングにて貴社のビジネスモデルと既存アカウントの課題を分析し、売上目標から逆算した最適プランをご提案します。</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-badge">STEP 03</span>
+          <h3>電子契約・LINE構築・制作開始</h3>
+          <p>電子契約締結・キックオフ後、コンセプトとKPIを確定。公式LINE成約導線の初期構築と並行し、企画・台本作成・映像編集を進めます。</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-badge">STEP 04</span>
+          <h3>運用開始・月次インサイト改善</h3>
+          <p>戦略に沿った定期投稿を開始。毎月の詳細な数値データ分析と改善ミーティングを通じて、3ヶ月目以降の媒体拡張や成約数最大化を推進します。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-diamond"></span>
+        <span class="section-en">FREQUENTLY ASKED QUESTIONS</span>
+        <h2>よくある質問</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary class="faq-q">Q. 初回10社限定の月額3万円〜プランとはどのような内容ですか？</summary>
+          <div class="faq-a">
+            実績公開（制作事例・運用データの一部掲載）へのご協力を条件に、初期コストを抑えてENLIXの企画構成・映像編集・運用をご体験いただける初回10社限定の特別枠です。稼働枠が10社に達し次第、通常のエントリー・スタンダード・プレミアムプランのみのご案内となりますので、お早めに公式LINEより空き状況をご確認ください。
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">Q. BtoBやニッチな専門業種でもSNSから成果は出ますか？</summary>
+          <div class="faq-a">
+            はい、可能です。ENLIXは「単なるバズ」ではなく、貴社のビジネスモデルやターゲット決裁者の課題を深く理解した上で企画を設計します。専門性の高い商材ほど、アニメ表現や線画表現を用いて分かりやすく翻訳し、公式LINEでの個別相談や資料請求へ誘導する導線が極めて有効に機能します。
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">Q. どのSNS媒体に対応していますか？</summary>
+          <div class="faq-a">
+            契約開始からの初期2ヶ月間は、最も拡散力と成約導線の相性が良い「Instagram Reels」「TikTok」および「公式LINE（初期構築・運用）」に集中して土台を構築します。3ヶ月目以降はオプションにて、YouTube Shorts・X（旧Twitter）・Threads・Facebookを加えた最大6媒体への横展開や、AIアニメーション・線画等の高度な映像表現へ拡張可能です。
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">Q. 撮影や台本作成もすべてお任せできますか？</summary>
+          <div class="faq-a">
+            戦略設計・企画構成・台本作成・映像編集・投稿代行・公式LINE構築まで一気通貫でENLIXが担当いたします。日々の動画素材については、当方がお渡しする分かりやすい撮影指示書に沿って貴社にて撮影・ご提出いただく形式（スマホ撮影で完結）を採用しており、出張撮影コストを抑えながら高頻度な投稿を実現しています。
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">Q. 契約期間の縛りや、修正回数のルールはどうなっていますか？</summary>
+          <div class="faq-a">
+            SNSアルゴリズムへの定着とデータ検証による安定した成約導線の構築のため、最低契約期間は3ヶ月間（4ヶ月目以降は1ヶ月ごとの自動更新・解約希望日の1ヶ月前までに通知）となります。また、制作物の修正は初稿提出後1回まで（テロップの誤字脱字・文言の微調整等）標準対応しております。
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">Q. 関東以外のエリアでも依頼可能ですか？</summary>
+          <div class="faq-a">
+            はい、全国対応しております。オンラインでの戦略ミーティングおよびクラウド上での素材共有・クリエイティブ確認体制により、関東圏（東京・神奈川・千葉・埼玉）はもちろん、関西・東海・九州・北海道など全国の法人様・店舗様をご支援可能です。
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section id="contact" style="background: var(--bg-secondary); border-bottom: none;">
+    <div class="container">
+      <div class="cta-box">
+        <div class="hero-eyebrow" style="margin-bottom: 18px;">無料相談は公式LINEまで｜初回10社限定・月額3万円〜受付中</div>
+        <h2>経営を支えるSNS運用の第一歩を、公式LINEで</h2>
+        <p>
+          「初回10社限定（月額3万円〜）の空き枠を確認したい」「自社の事業モデルに合うSNS戦略を相談したい」という経営者様は、下記よりENLIX公式LINEを友だち追加のうえ、お気軽にメッセージをお送りください。代表・小倉より直接ご返信いたします。
+        </p>
+
+        <div class="line-action-card">
+          <div class="qr-box">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=136x136&data=https%3A%2F%2Flin.ee%2Fxar3wN6" alt="ENLIX公式LINE QRコード" width="136" height="136" style="display:block;" />
+            <span>スマホでQR読み取り</span>
+          </div>
+          <div class="line-btn-wrap">
+            <a href="https://lin.ee/xar3wN6" target="_blank" rel="noopener" class="btn btn-line" style="padding: 18px 28px; font-size: 1rem; width: 100%;">
+              公式LINEで無料相談・空き枠確認をする
+            </a>
+            <p>
+              ※友だち追加後、トーク画面より「無料相談希望」または「10社限定枠について」とメッセージをお送りください。強引な営業電話や売り込みは一切いたしません。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Web Form (Backup for Corporate without LINE) -->
+      <div class="form-wrap">
+        <h3>LINEをご利用でない法人様向け Webお問い合わせフォーム</h3>
+        <p class="form-sub-note">※スムーズな日程調整・ヒアリングが可能な「公式LINE」でのご相談を推奨しております。</p>
+        <form id="inquiry-form">
+          <div class="form-group">
+            <label for="company">会社名・屋号 <span class="badge-req">必須</span></label>
+            <input type="text" id="company" class="form-control" placeholder="例：株式会社〇〇" required />
+          </div>
+
+          <div class="form-group">
+            <label for="name">ご担当者名 <span class="badge-req">必須</span></label>
+            <input type="text" id="name" class="form-control" placeholder="例：山田 太郎" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">メールアドレス <span class="badge-req">必須</span></label>
+            <input type="email" id="email" class="form-control" placeholder="例：info@example.co.jp" required />
+          </div>
+
+          <div class="form-group">
+            <label for="tel">お電話番号 <span class="badge-opt">任意</span></label>
+            <input type="tel" id="tel" class="form-control" placeholder="例：03-1234-5678" />
+          </div>
+
+          <div class="form-group">
+            <label for="topic">ご希望の相談内容 <span class="badge-req">必須</span></label>
+            <select id="topic" class="form-control" required>
+              <option value="">選択してください</option>
+              <option value="初回10社限定・月額3万円〜特別枠のご相談">初回10社限定・月額3万円〜特別枠のご相談</option>
+              <option value="無料オンライン戦略相談（30分）の予約">無料オンライン戦略相談（30分）の予約</option>
+              <option value="エントリープラン（初期20万/月額20万）のご相談">エントリープラン（初期20万/月額20万）のご相談</option>
+              <option value="スタンダードプラン（初期30万/月額30万）のご相談">スタンダードプラン（初期30万/月額30万）のご相談</option>
+              <option value="プレミアムプラン（初期50万/月額50万）のご相談">プレミアムプラン（初期50万/月額50万）のご相談</option>
+              <option value="AI映像制作・公式LINE構築・複数アカウントのご相談">AI映像制作・公式LINE構築・複数アカウントのご相談</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="detail">現在の課題・ご相談詳細（アカウントURL等があればご記載ください）</label>
+            <textarea id="detail" class="form-control" placeholder="例：初回10社限定の月額3万円〜プランについて詳細を聞きたいです。"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-gold" style="width: 100%; padding: 16px; font-size: 0.98rem;">
+            上記の内容で無料相談・お見積りを申し込む（メーラー起動）
+          </button>
+        </form>
+
+        <div id="form-success">
+          <h4 style="font-size: 1.25rem; color: var(--accent-gold); margin-bottom: 12px;">お問い合わせ内容を作成しました</h4>
+          <p style="color: var(--text-secondary); margin-bottom: 24px;">起動したメールソフトよりそのまま送信してください。メールソフトが起動しない場合は、<strong>enlixsns@gmail.com</strong> または<strong>公式LINE</strong>まで直接ご連絡ください。</p>
+          <button type="button" id="reset-form-btn" class="btn btn-outline">フォーム入力画面に戻る</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-name" style="margin-bottom: 6px;">ENLIX</div>
+          <div class="brand-sub" style="margin-bottom: 16px;">SNS MARKETING PARTNER</div>
+          <p style="line-height: 1.85; word-break: normal;">経営理解とSNSマーケティングの専門知見を融合し、事業成長と利益創出を支えるSNSパートナー。経営の資産となるSNS基盤を構築します。</p>
+        </div>
+
+        <div>
+          <div class="footer-title">CORPORATE PROFILE</div>
+          <ul class="footer-list">
+            <li><strong>屋号 / 商号</strong>：ENLIX（エンリックス）</li>
+            <li><strong>代表</strong>：小倉 啓裕</li>
+            <li><strong>拠点・対応</strong>：関東拠点（神奈川県相模原市／全国対応）</li>
+            <li><strong>TEL</strong>：<a href="tel:09015248970">090-1524-8970（受付 9:00〜21:00）</a></li>
+            <li><strong>MAIL</strong>：<a href="mailto:enlixsns@gmail.com">enlixsns@gmail.com</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">NAVIGATION</div>
+          <ul class="footer-list">
+            <li><a href="#top">トップページ</a></li>
+            <li><a href="#philosophy">私たちの思想</a></li>
+            <li><a href="#creative">4つの映像表現</a></li>
+            <li><a href="#comparison">他社との違い</a></li>
+            <li><a href="#pricing">料金・プラン（初回10社限定枠）</a></li>
+            <li><a href="#assurance">3つの安心保証</a></li>
+            <li><a href="#faq">よくある質問</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; ENLIX. All Rights Reserved.</span>
+        <div style="display:flex; gap:20px;">
+          <a href="#tokushoho" onclick="document.getElementById('tokushoho-modal').style.display='block'; return false;">特定商取引法に基づく表記</a>
+          <a href="#privacy" onclick="document.getElementById('privacy-modal').style.display='block'; return false;">プライバシーポリシー</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tokushoho Modal -->
+  <div id="tokushoho-modal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.78); z-index:200; padding:24px; overflow-y:auto;">
+    <div style="max-width:680px; margin:40px auto; background:#152134; border:1px solid var(--border-strong); border-radius:8px; padding:32px; position:relative;">
+      <button onclick="document.getElementById('tokushoho-modal').style.display='none'" style="position:absolute; top:16px; right:16px; background:none; border:none; color:#FFF; font-size:1.5rem; cursor:pointer;">&times;</button>
+      <h3 style="margin-bottom:16px; color:var(--accent-gold);">特定商取引法に基づく表記</h3>
+      <ul style="list-style:none; font-size:0.88rem; color:var(--text-secondary); line-height:1.85; word-break:normal;">
+        <li><strong>事業者名</strong>：ENLIX（エンリックス）</li>
+        <li><strong>代表責任者</strong>：小倉 啓裕</li>
+        <li><strong>所在地</strong>：〒252-0314 神奈川県相模原市南区南台6丁目14-25 トーシンコーポ南台</li>
+        <li><strong>連絡先</strong>：TEL 090-1524-8970（受付 9:00〜21:00） / MAIL enlixsns@gmail.com</li>
+        <li><strong>販売価格・委託料</strong>：各プラン表記のとおり（税別）。初回10社限定モニター枠は月額30,000円（税別）〜。</li>
+        <li><strong>支払方法・時期</strong>：銀行振込（原則として毎月末日締め翌月末日払い、または個別契約書に定める期日）。</li>
+        <li><strong>契約期間・解約条件</strong>：最低契約期間3ヶ月間。以降1ヶ月ごとの自動更新（解約希望日の1ヶ月前までに通知）。</li>
+        <li><strong>免責事項</strong>：本サービスはベストエフォート型の業務委託であり、特定の再生数・フォロワー数・売上を保証するものではありません。</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Privacy Policy Modal -->
+  <div id="privacy-modal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.78); z-index:200; padding:24px; overflow-y:auto;">
+    <div style="max-width:680px; margin:40px auto; background:#152134; border:1px solid var(--border-strong); border-radius:8px; padding:32px; position:relative;">
+      <button onclick="document.getElementById('privacy-modal').style.display='none'" style="position:absolute; top:16px; right:16px; background:none; border:none; color:#FFF; font-size:1.5rem; cursor:pointer;">&times;</button>
+      <h3 style="margin-bottom:16px; color:var(--accent-gold);">プライバシーポリシー</h3>
+      <p style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:12px;">ENLIX（以下「当方」）は、お客様の個人情報の保護を重要な責務と認識し、以下のとおり適切に取り扱います。</p>
+      <p style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:12px;"><strong>1. 個人情報の利用目的</strong><br />お問い合わせへの回答、無料戦略相談の実施、サービスに関するご提案のために利用いたします。</p>
+      <p style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:12px;"><strong>2. 第三者提供の制限</strong><br />法令に基づく場合を除き、ご本人の同意なく個人情報を第三者に開示・提供いたしません。</p>
+      <p style="font-size:0.9rem; color:var(--text-secondary);"><strong>3. お問い合わせ窓口</strong><br />ENLIX 代表：小倉 啓裕 / Mail：enlixsns@gmail.com / Tel：090-1524-8970</p>
+    </div>
+  </div>
+
+  <!-- Sticky Bottom Bar -->
+  <div class="sticky-bar">
+    <a href="tel:09015248970" class="btn btn-outline">電話相談</a>
+    <a href="https://lin.ee/xar3wN6" target="_blank" rel="noopener" class="btn btn-line">公式LINEで無料相談（初回10社限定枠受付中）</a>
+  </div>
+
+  <script>
+    const form = document.getElementById('inquiry-form');
+    const successBox = document.getElementById('form-success');
+    const resetBtn = document.getElementById('reset-form-btn');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const company = document.getElementById('company').value;
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const tel = document.getElementById('tel').value || '未入力';
+      const topic = document.getElementById('topic').value;
+      const detail = document.getElementById('detail').value || 'なし';
+
+      const subject = encodeURIComponent('【ENLIX無料相談・お見積り依頼】' + company + ' ' + name + '様');
+      const body = encodeURIComponent(
+        '会社名・屋号：' + company + '
+' +
+        'ご担当者名：' + name + '
+' +
+        'メールアドレス：' + email + '
+' +
+        'お電話番号：' + tel + '
+' +
+        'ご希望の相談内容：' + topic + '
+' +
+        'ご相談詳細：
+' + detail
+      );
+
+      form.style.display = 'none';
+      successBox.style.display = 'block';
+      window.location.href = 'mailto:enlixsns@gmail.com?subject=' + subject + '&body=' + body;
+    });
+
+    resetBtn.addEventListener('click', function() {
+      form.reset();
+      successBox.style.display = 'none';
+      form.style.display = 'block';
+    });
+  </script>
+</body>
+</html>
